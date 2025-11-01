@@ -1,0 +1,21 @@
+
+html, body{
+    margin: 0;
+}
+header{
+    height: 50px;
+    background: linear-gradient(90deg, rgb(124, 204, 239), rgb(234, 114, 216));
+    color: white;
+    line-height: 50px;
+}
+footer{
+    height: 30px;
+    line-height: 30px;
+    background: linear-gradient(90deg, rgb(124, 204, 239), rgb(234, 114, 216));
+    color: white;
+    font-size: 8pt;
+    text-align: center;
+}
+section{
+    height: calc(100% - 80px);
+}
